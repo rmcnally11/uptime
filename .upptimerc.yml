@@ -15,13 +15,16 @@ sites:
   - name: Dock Posted for marinas
     url: https://www.dockposted.com/for-marinas
     expectedStatusCodes: [200]
+  - name: Wild Kit home
+    url: https://www.getwildkit.com/
+    expectedStatusCodes: [200]
 
 status-website:
   baseUrl: /uptime
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
   name: Uptime
   introTitle: Uptime
-  introMessage: Status of four public pages.
+  introMessage: Status of five public pages.
   navbar:
     - title: Status
       href: /
